@@ -1,5 +1,6 @@
 Welcome to the CS_651_ExerciseSaaS wiki!
 
+[App Running:](https://github.com/mkodali37/CS_651_ExerciseSaaS/wiki/App-Running)
 
 
 
